@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/justrunme/devops-admin-platform/ui
-  tag: b8d12588b9b5f1208a19bfdad8a3313e25490c45
+  tag: d4a795ba320cae09cf7ea96fe3a096af33742899
 
 service:
   type: ClusterIP
